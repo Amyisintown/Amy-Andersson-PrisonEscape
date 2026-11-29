@@ -42,5 +42,14 @@ I wondered the same thing until I saw it cost 10 SEK to go to the bathroom at Mc
 - `.csproj` – The C# project file.
 - `README.md` – Information about the game.
 
+## Laundry Exit, in this case just a normal window exit – Test Results
+
+| Test | Condition | Expected result | Actual result |
+|---|---|---|---|
+| 1 | Wearing alien uniform + walk | Successful escape | Passed |
+| 2 | Wearing alien uniform + run | Failed escape | Passed |
+| 3 | No alien uniform | Failed escape | Passed |
+| 4 | Invalid input | Invalid choice | Passed |
+
 ## Author
 Amy, which is me. Amy Andersson. This program was created as a C# programming assignment.
