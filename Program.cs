@@ -178,7 +178,7 @@ switch (rutt)
 
         if (blipp && skiftnyckel)
         {
-            Console.WriteLine("\nYou use the payment card and alien tool to hack the console.");
+            Console.WriteLine("\nYou use the payment card and alien tool to hack the console. It cost 10 dollars to open the door, weirdly enough.");
             Console.WriteLine("\nThe laser beams turn off!");
             Console.WriteLine("\nYOU ESCAPED SUCCESSFULLY, YOU'RE FREE!");
         }
