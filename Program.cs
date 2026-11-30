@@ -53,13 +53,10 @@ Enter your choice:");
 
     Console.Clear();
 
-    // Sök igenom cellen
-
-    if (val == "1" && !blipp) // Hitta blippen
+    if (val == "1" && !blipp) // Find the contactless payment card
     {
         blipp = true;
         tittar++;
-
         Console.WriteLine("You found a contactless payment card, maybe you could pay your way out");
     }
 
