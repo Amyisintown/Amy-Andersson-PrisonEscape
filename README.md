@@ -38,9 +38,9 @@ I wondered the same thing until I saw it cost 10 SEK to go to the bathroom at Mc
 
 ## Project files
 
-- `Program.cs` – The game code.
-- `.csproj` – The C# project file.
-- `README.md` – Information about the game.
+- `Program.cs` - The game code.
+- `.csproj` - The C# project file.
+- `README.md` - Information about the game.
 
 ## Laundry Exit, in this case just a normal window exit – Test Results
 
